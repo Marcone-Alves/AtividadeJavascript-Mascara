@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+#form{
+    width: 100vw;
+    height: 100vb;
+    padding-top: 5%;
+    font-size: 25px;
+    text-align: center;
+    display: grid;
+}
+
+#nome-txt{
+    height: 3vh;
+    width: 30%;
+    margin: 0% 3.2% 3% 5%;
+}
+
+#endereco-txt{
+    height: 3vh;
+    width: 30%;
+    margin: 0% 3.2% 3% 3.2%;
+}
+
+#CEP-txt{
+    height: 3vh;
+    width: 30%;
+    margin: 0% 3.2% 3% 6%;
+}
+
+#CPF-txt{
+    height: 3vh;
+    width: 30%;
+    margin: 0% 3.2% 3% 6%;
+}
+
+#TELEFONE-txt{
+    height: 3vh;
+    width: 30%;
+    margin: 0% 3.2% 3% 4%;
+}
+
+#CNPJ-txt{
+    height: 3vh;
+    width: 30%;
+    margin: 0% 3.2% 3% 5%;
+}
+
+#CODIGO-txt{
+    height: 3vh;
+    width: 30%;
+    margin: 0% 3.2% 3% 3.4%;
+}
+
+#enviar{
+    width: 10%;
+    height: 60%;
+    margin-bottom: 30px;
+}

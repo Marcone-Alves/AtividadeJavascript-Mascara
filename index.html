@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <form action="" id="form">
+
+        <div>
+            Nome:
+
+            <input type="text" id="nome-txt">
+        </div>
+
+        <div>
+            Endereço:
+
+            <input type="text" id="endereco-txt">
+        </div>
+
+        <div>
+            CEP:
+
+            <input type="text" id="CEP-txt" oninput=mascara_cep() maxlength="10">
+        </div>
+
+        <div>
+            CPF:
+
+            <input type="text" id="CPF-txt" oninput=mascara_cpf() maxlength="14">
+        </div>
+
+        <div>
+            Telefone:
+
+            <input type="text" id="TELEFONE-txt" oninput=mascara_telefone()>
+        </div>
+
+        <div>
+            CNPJ:
+
+            <input type="text" id="CNPJ-txt" oninput=mascara_cnpj()>
+        </div>
+
+        <div>
+            CODIGO:
+
+            <input type="text" id="CODIGO-txt" oninput=mascara_codigo()>
+        </div>
+
+        <div>
+            <input type="submit" value="Enviar" id="enviar" oninput=enviar()>
+        </div>
+        
+
+    </form>
+
+
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
